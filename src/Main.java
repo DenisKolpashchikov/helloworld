@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Приве-е-е-е-ет... ЧувачЁЁЁЁк!!!");
+        System.out.println("Привет мир... и...");
+        System.out.println("Hello world!");
     }
 }
